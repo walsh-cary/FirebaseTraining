@@ -19,6 +19,7 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
+        maven { url = uri("https://splunk.jfrog.io/splunk/otel-android-releases") }
     }
 }
 
